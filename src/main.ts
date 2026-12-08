@@ -23,7 +23,7 @@ export default class TreegenPlugin extends Plugin {
     this.addCommand({
       id: "generate-tree-picker",
       name: "Generate tree from code block",
-      icon: "tree-pine",
+      icon: "circle-chevron-up",
       editorCallback: (editor: Editor) => {
         this.generateWithPicker(editor);
       },
@@ -32,7 +32,7 @@ export default class TreegenPlugin extends Plugin {
     this.addCommand({
       id: "generate-tree-at-cursor",
       name: "Generate tree in code block at cursor",
-      icon: "tree-pine",
+      icon: "list-tree",
       editorCallback: (editor: Editor) => {
         this.generateAtCursor(editor);
       },
@@ -41,7 +41,7 @@ export default class TreegenPlugin extends Plugin {
     this.addCommand({
       id: "remove-tree-picker",
       name: "Remove tree from code block",
-      icon: "tree-pine",
+      icon: "circle-chevron-down",
       editorCallback: (editor: Editor) => {
         this.removeWithPicker(editor);
       },
@@ -50,7 +50,7 @@ export default class TreegenPlugin extends Plugin {
     this.addCommand({
       id: "remove-tree-at-cursor",
       name: "Remove tree in code block at cursor",
-      icon: "tree-pine",
+      icon: "circle-x",
       editorCallback: (editor: Editor) => {
         this.removeAtCursor(editor);
       },
