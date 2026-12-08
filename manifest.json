@@ -1,0 +1,9 @@
+{
+  "id": "treegen",
+  "name": "Treegen",
+  "version": "1.1.0",
+  "minAppVersion": "1.1.0",
+  "description": "Generate ASCII/Unicode tree structure diagrams from indented lists in Markdown code blocks.",
+  "author": "wheat-thin-wiens",
+  "isDesktopOnly": false
+}
