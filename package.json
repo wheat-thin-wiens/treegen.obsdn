@@ -1,6 +1,6 @@
 {
   "name": "obsidian-treegen",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Generate tree-like structure diagrams in Markdown code blocks in Obsidian.",
   "main": "main.js",
   "scripts": {
