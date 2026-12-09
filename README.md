@@ -1,12 +1,13 @@
-# Treegen for Obsidian
+# `treegen.obsdn`
 
-Generate Unicode tree structure diagrams from indented lists inside Markdown code blocks. Ported from `treegen.nvim`.
+Generate Unicode tree structure diagrams from indented lists inside code blocks. Ported from [treegen.nvim](https://github.com/wheat-thin-wiens/treegen.nvim).
+
+Disclaimer - This was written in cooperation with Gemini Neon.
 
 ## Example
 
 Input inside a code block:
 
-````markdown
 ```
 thing1
     subthing1
@@ -15,11 +16,9 @@ thing2
     subthing3
 thing3
 ```
-````
 
 Generated output:
 
-````markdown
 ```
 thing1
 ├── subthing1
@@ -28,7 +27,6 @@ thing2
 ╰── subthing3
 thing3
 ```
-````
 
 ## Commands
 
@@ -57,3 +55,7 @@ To install manually in an Obsidian vault, copy `manifest.json`, `main.js`, and `
 ```
 
 Then enable **Treegen** under **Settings → Community plugins**.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
